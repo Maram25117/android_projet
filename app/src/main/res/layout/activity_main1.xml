@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+    <TextView
+        android:textColor="@color/green"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:layout_marginTop="20dp"
+        android:textSize="35sp"
+        android:layout_centerHorizontal="true"
+        android:text="@string/app_name"
+        style="@style/BoldVioletText" />
+
+
+    <EditText
+        android:id="@+id/editTextBookId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="ID du livre à supprimer"
+        android:layout_below="@id/buttonGetAllBooks"
+        android:textColor="@color/black"
+        android:layout_marginTop="30dp"
+        android:layout_marginStart="16dp"
+        android:textStyle="bold"
+        android:layout_marginEnd="16dp"
+        android:minHeight="48dp"
+        android:padding="8dp"
+        android:inputType="number"/>
+
+    <EditText
+        android:id="@+id/editTextTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/title"
+        android:textColor="@color/black"
+        android:layout_marginTop="85dp"
+        android:textStyle="bold"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:minHeight="48dp"
+        android:padding="8dp"
+        android:inputType="text"
+        android:autofillHints="title"/>
+
+     <EditText
+    android:id="@+id/editTextAuthor"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:hint="@string/author"
+    android:layout_below="@id/editTextTitle"
+    android:textStyle="bold"
+    android:textColor="@color/black"
+    android:layout_marginTop="20dp"
+    android:layout_marginStart="16dp"
+    android:layout_marginEnd="16dp"
+    android:minHeight="48dp"
+    android:padding="8dp"
+    android:inputType="text"
+    android:autofillHints="author"/>
+
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/buttonAdd"
+        android:layout_width="250dp"
+        android:layout_height="60dp"
+        android:text="@string/button_add_book"
+        android:layout_below="@id/editTextAuthor"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="30dp"
+        android:onClick="addBook"
+        android:textStyle="bold"
+        style="@android:style/Widget.Button"
+        android:layout_marginStart="15dp"
+        android:layout_marginEnd="15dp"
+        android:background="@drawable/edittext_background"
+        android:textColor="@color/white"/>
+
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/buttonGetAllBooks"
+        android:layout_width="250dp"
+        android:layout_height="60dp"
+        android:ems="10"
+        android:textColorHint="@color/green"
+        android:layout_below="@id/buttonAdd"
+        android:textColor="@color/white"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp"
+        android:textStyle="bold"
+        style="@android:style/Widget.Button"
+        android:layout_marginStart="15dp"
+        android:layout_marginEnd="15dp"
+        android:text="Afficher liste des livres"
+        android:onClick="getAllBooks"
+        android:background="@drawable/edittext_background"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/buttonDeleteBook"
+        android:layout_width="250dp"
+        android:layout_height="60dp"
+        style="@android:style/Widget.Button"
+        android:text="@string/button_delete_book"
+        android:layout_below="@id/buttonGetAllBooks"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="90dp"
+        android:layout_marginStart="15dp"
+        android:textStyle="bold"
+        android:layout_marginEnd="15dp"
+        android:onClick="deleteBook"
+        android:background="@drawable/edittext_background"
+        android:textColor="@color/white"/>
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        android:layout_below="@id/buttonDeleteBook"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp"
+        android:src="@drawable/livre" />
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guideline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_begin="30dp" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+
+
+
+</RelativeLayout>

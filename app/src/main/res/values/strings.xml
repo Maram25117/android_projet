@@ -1,0 +1,17 @@
+<resources>
+   <!-- <string name="app_name">asmr15</string>-->
+    <string name="app_name">Gestion des Livres</string>
+    <string name="id_label">ID :</string>
+    <string name="title_label">Titre :</string>
+    <string name="author_label">Auteur :</string>
+    <string name="no_books_found">Aucun livre trouvé</string>
+    <!--<string name="books_list">Liste des Livres</string>-->
+    <string name="books_list_title">Liste des Livres</string>
+
+    <string name="title">Titre</string>
+    <string name="author">Auteur</string>
+    <string name="button_add_book">Ajouter un livre</string>
+    <string name="button_get_all_books">Obtenir tous les livres</string>
+    <string name="button_delete_book">Supprimer un livre</string>
+    <string name="delete_book">Supprimer le livre</string>
+</resources>

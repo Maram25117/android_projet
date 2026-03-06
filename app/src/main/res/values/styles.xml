@@ -1,0 +1,45 @@
+<resources>
+
+ <!-- Style pour les étiquettes de texte (ID, Titre, Auteur) -->
+ <style name="TextLabelViolet">
+  <item name="android:textColor">@color/green</item>
+  <item name="android:textStyle">bold</item>
+  <item name="android:textSize">20sp</item>
+  <item name="android:layout_marginTop">8dp</item>
+ </style>
+
+ <!-- Style pour les valeurs de texte (ID, Titre, Auteur) -->
+ <style name="TextValueBlack">
+  <item name="android:textColor">@color/black</item>
+  <item name="android:textStyle">normal</item>
+  <item name="android:textSize">20sp</item>
+  <item name="android:layout_marginTop">4dp</item>
+ </style>
+ <style name="BoldLeftAlignedText">
+  <item name="android:textStyle">bold</item>
+  <item name="android:layout_width">wrap_content</item>
+  <item name="android:layout_height">wrap_content</item>
+  <item name="android:layout_gravity">start|center_vertical</item> <!-- Aligné à gauche -->
+ </style>
+
+ <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+  <!-- Autres attributs de style -->
+  <item name="android:actionBarStyle">@style/MyActionBar</item>
+ </style>
+ <style name="BoldVioletText">
+  <item name="android:textStyle">bold</item>
+  <item name="android:textSize">30sp</item>
+  <item name="android:textColor">@color/green</item>
+ </style>
+
+ <style name="MyActionBar" parent="@style/Widget.AppCompat.Light.ActionBar.Solid.Inverse">
+  <item name="android:layout_gravity">center</item>
+  <item name="android:gravity">center</item>
+  <item name="android:textColor">#FF00FF</item> <!-- Violet -->
+  <item name="android:textStyle">bold</item> <!-- Gras -->
+ </style>
+
+ <!-- Ajoutez d'autres styles si nécessaire -->
+
+</resources>
+
